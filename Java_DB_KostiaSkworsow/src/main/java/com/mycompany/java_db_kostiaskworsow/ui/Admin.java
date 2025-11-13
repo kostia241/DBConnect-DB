@@ -5,12 +5,15 @@
  */
 package com.mycompany.java_db_kostiaskworsow.ui;
 
+import java.util.HashMap;
+import java.util.Map;
+
 /**
  *
  * @author student
  */
 public class Admin extends javax.swing.JPanel {
-
+DefaulTableModel dtm;
     /**
      * Creates new form Adm
      */
@@ -76,7 +79,7 @@ public class Admin extends javax.swing.JPanel {
 
         jButton1.setText("Закрыть");
 
-        jButton2.setText("jButton2");
+        jButton2.setText("добавить");
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(this);
         this.setLayout(layout);
@@ -136,7 +139,17 @@ public class Admin extends javax.swing.JPanel {
                 .addComponent(jButton1))
         );
     }// </editor-fold>//GEN-END:initComponents
-
+Map<String, Admin> product = new HashMap<>();
+        Admin.put(jTextField2.getText(), new Admin(jTextField2.getText());
+        for (Map.Entry<String, Admin> entry : admin.entrySet()) {
+            String key = entry.getKey();
+            Admin value = entry.getValue();
+            int price = value.getPrice();
+            String row[]={value.getName(),value.getCategoria(),String.valueOf(price)};
+            dtm.addRow(row);
+            System.out.println(key);
+        }
+        
     private void jTextField1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTextField1ActionPerformed
         // TODO add your handling code here:
     }//GEN-LAST:event_jTextField1ActionPerformed
